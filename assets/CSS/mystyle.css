@@ -1,9 +1,50 @@
 h1{
-    color:seagreen
+    color:seagreen;
+    background-color: red;
+    text-decoration-line: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: yellowgreen;
+    text-transform: uppercase;
+    text-align: center;
+    text-shadow: 2px 2px 5px purple;
+    font-family: "Redaction 35", Times, serif;
+    font-style: italic;
 }
 h2{
-    color:plum
+    color:yellow;
+    background-color: lightgreen;
+}
+p{
+    font-size: 2rem;
+    text-align: left;
+    text-align-last: left;
+    text-indent: 10vw;
 }
 #heading-one{
     color:blue
+}
+.primary-color{
+    color: orange
+}
+
+.primary-color-background{
+    background-color: green
+}
+body{
+    background-image: url("../images/otter2.jpg");
+    background-position: 25% 75%;
+    background-attachment: fixed;
+    background-size: contain;
+}
+body {
+    color: yellow;
+}
+a{
+   /* color:white;
+    text-decoration: none;
+    background-color: black;
+    padding-bottom: 5px;
+    display: block;
+    text-align: center*/
+
 }
