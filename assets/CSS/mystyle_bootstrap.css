@@ -50,7 +50,7 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
   --site-link-hover: #9b461f;; /* EDIT: hyperlinks on mouse hover */
 
   /* Fonts and sizing */
-  --site-font: system-ui, -apple-system, "#", Roboto, Arial, sans-serif; /* EDIT: body text font stack, form and Bootstrap body font */
+  --site-font: "Spectral", system-ui, -apple-system, "Times New Roman", serif; /* EDIT: body text font stack, form and Bootstrap body font */
   --site-heading-font: var(--site-font); /* EDIT: font for headings h1–h6 */
   --site-base-size: 1rem; /* EDIT: body text size; rem-based sizes depend on root font size */
   --site-line-height: 1.6; /* EDIT: body paragraph line spacing */
@@ -111,7 +111,11 @@ body {
   font-size: var(--site-base-size);
   line-height: var(--site-line-height);
   color: var(--site-text);
-  background: var(--site-body-bg);
+  background-image: url("../images/background%20photo%20water.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 /* Headings: typography and colour for HTML headings and Bootstrap .h1–.h6; edit Section A (line-height is 1.2 here). */
 h1, h2, h3, h4, h5, h6,
@@ -388,11 +392,14 @@ button:focus-visible,
     width: 17rem;
     height: calc(100vh - 2rem);
     align-items: flex-start;
-    padding: 1rem;
+    padding: 0.5 rem 1rem;
     border: none;
-    border-radius: var(--site-radius-lg);
+    border-radius: 0.5rem;
     box-shadow: var(--site-shadow);
     overflow-y: auto;
+    width: fit-content;
+    margin: 0 auto;
+    height: fit-content;
   }
 
   #nav .container-fluid {
@@ -410,5 +417,6 @@ button:focus-visible,
 
   body {
     padding-left: 19rem;
+    padding-right: 16rem;
   }
 }
