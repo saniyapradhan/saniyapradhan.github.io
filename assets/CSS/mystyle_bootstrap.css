@@ -378,3 +378,37 @@ button:focus-visible,
     animation-iteration-count: 1 !important;
   }
 }
+
+@media (min-width: 992px) {
+  #nav .navbar {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 1030;
+    width: 17rem;
+    height: calc(100vh - 2rem);
+    align-items: flex-start;
+    padding: 1rem;
+    border: none;
+    border-radius: var(--site-radius-lg);
+    box-shadow: var(--site-shadow);
+    overflow-y: auto;
+  }
+
+  #nav .container-fluid {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  #nav .navbar-collapse {
+    width: 100%;
+  }
+
+  #nav .navbar-nav {
+    flex-direction: column;
+  }
+
+  body {
+    padding-left: 19rem;
+  }
+}
