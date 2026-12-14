@@ -19,18 +19,18 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
    ======================================================================== */
 :root{
   /* Brand palette */
-  --site-primary: #dea450; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
-  --site-primary-hover: #9b461f; /* EDIT: primary hover colour; hovered buttons and links */
-  --site-primary-active: #6a1d2f; /* EDIT: pressed/selected primary button colour */
-  --site-primary-rgb: 222, 164, 80; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
-  --site-secondary: #354c3c; /* EDIT: secondary brand colour; secondary buttons and utility classes */
-  --site-secondary-hover: #42354c; /* EDIT: hover state for secondary buttons and links */
-  --site-secondary-active: #6a1d2f; /* EDIT: pressed/selected secondary buttons */
-  --site-secondary-rgb: 53, 76, 60; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
+  --site-primary: #000000; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
+  --site-primary-hover: #3de85c; /* EDIT: primary hover colour; hovered buttons and links */
+  --site-primary-active: #000000; /* EDIT: pressed/selected primary button colour */
+  --site-primary-rgb: 0, 0, 0; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
+  --site-secondary: #3de85c; /* EDIT: secondary brand colour; secondary buttons and utility classes */
+  --site-secondary-hover: #000000; /* EDIT: hover state for secondary buttons and links */
+  --site-secondary-active: #000000; /* EDIT: pressed/selected secondary buttons */
+  --site-secondary-rgb: 61, 232, 92; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
 
   /* Semantic colors — adjust to match your brand */
-  --site-success: #198754; /* EDIT: success/confirmation status colour */
-  --site-success-rgb: 25, 135, 84; /* EDIT: RGB channels matching success colour */
+  --site-success: #3de85c; /* EDIT: success/confirmation status colour */
+  --site-success-rgb: 61, 232, 92; /* EDIT: RGB channels matching success colour */
   --site-info: #0dcaf0; /* EDIT: information status colour */
   --site-info-rgb: 13, 202, 240; /* EDIT: RGB channels matching information colour */
   --site-warning: #ffc107; /* EDIT: caution/warning status colour; check text contrast */
@@ -39,15 +39,15 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
   --site-danger-rgb: 220, 53, 69; /* EDIT: RGB channels matching danger colour */
 
   /* Backgrounds and text */
-  --site-body-bg: #ffffff; /* EDIT: overall page background */
-  --site-surface:#dea450; /* EDIT: cards, forms, modals and accordion backgrounds */
-  --site-surface-muted: #9b461f; /* EDIT: shaded sections, card headers, dropdown hover and footer */
-  --site-text: #42354c; /* EDIT: default paragraph/body and table text */
-  --site-text-muted: #42354c; /* EDIT: subdued labels, footer text and .text-muted */
-  --site-heading: #6a1d2f; /* EDIT: all heading text (h1–h6), navbar brand */
-  --site-border: #dee2e6; /* EDIT: cards, forms, tables and component borders */
-  --site-link: #dea450;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
-  --site-link-hover: #9b461f;; /* EDIT: hyperlinks on mouse hover */
+  --site-body-bg: #eee6d5; /* EDIT: overall page background */
+  --site-surface:#ffffff; /* EDIT: cards, forms, modals and accordion backgrounds */
+  --site-surface-muted: #ffffff; /* EDIT: shaded sections, card headers, dropdown hover and footer */
+  --site-text: #000000; /* EDIT: default paragraph/body and table text */
+  --site-text-muted: #333333; /* EDIT: subdued labels, footer text and .text-muted */
+  --site-heading: #000000; /* EDIT: all heading text (h1–h6), navbar brand */
+  --site-border: #ffffff; /* EDIT: cards, forms, tables and component borders */
+  --site-link: #000000;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
+  --site-link-hover: #3de85c;; /* EDIT: hyperlinks on mouse hover */
 
   /* Fonts and sizing */
   --site-font: "Spectral", system-ui, -apple-system, "Times New Roman", serif; /* EDIT: body text font stack, form and Bootstrap body font */
@@ -86,7 +86,7 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
   --bs-danger: var(--site-danger);
   --bs-danger-rgb: var(--site-danger-rgb);
   --bs-body-bg: var(--site-body-bg);
-  --bs-body-bg-rgb: 255, 255, 255; /* EDIT HERE: RGB values MUST match --site-body-bg for Bootstrap opacity utilities */
+  --bs-body-bg-rgb: 0, 0, 0; /* EDIT HERE: RGB values MUST match --site-body-bg for Bootstrap opacity utilities */
   --bs-body-color: var(--site-text);
   --bs-border-color: var(--site-border);
   --bs-border-radius: var(--site-radius);
@@ -111,7 +111,7 @@ body {
   font-size: var(--site-base-size);
   line-height: var(--site-line-height);
   color: var(--site-text);
-  background-image: url("../images/background%20photo%20water.JPG");
+  background-color: parchment;  
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -233,7 +233,7 @@ button:focus-visible,
    ======================================================================== */
 /* Text inputs and select menus: border, corner radius, surface and text; Section A. */
 .form-control, .form-select {
-  border-color: var(--site-border);
+  border-color: #000000;
   border-radius: var(--site-radius);
   background-color: var(--site-surface);
   color: var(--site-text);
