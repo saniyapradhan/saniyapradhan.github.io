@@ -86,7 +86,7 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
   --bs-danger: var(--site-danger);
   --bs-danger-rgb: var(--site-danger-rgb);
   --bs-body-bg: var(--site-body-bg);
-  --bs-body-bg-rgb: 0, 0, 0; /* EDIT HERE: RGB values MUST match --site-body-bg for Bootstrap opacity utilities */
+  --bs-body-bg-rgb: 238, 230, 213; /* EDIT HERE: RGB values MUST match --site-body-bg for Bootstrap opacity utilities */
   --bs-body-color: var(--site-text);
   --bs-border-color: var(--site-border);
   --bs-border-radius: var(--site-radius);
@@ -111,7 +111,7 @@ body {
   font-size: var(--site-base-size);
   line-height: var(--site-line-height);
   color: var(--site-text);
-  background-color: parchment;  
+  background-color: var(--site-body-bg);  
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
