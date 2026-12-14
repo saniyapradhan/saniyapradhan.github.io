@@ -19,14 +19,14 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
    ======================================================================== */
 :root{
   /* Brand palette */
-  --site-primary: #000000; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
-  --site-primary-hover: #3de85c; /* EDIT: primary hover colour; hovered buttons and links */
-  --site-primary-active: #000000; /* EDIT: pressed/selected primary button colour */
-  --site-primary-rgb: 0, 0, 0; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
-  --site-secondary: #3de85c; /* EDIT: secondary brand colour; secondary buttons and utility classes */
-  --site-secondary-hover: #000000; /* EDIT: hover state for secondary buttons and links */
-  --site-secondary-active: #000000; /* EDIT: pressed/selected secondary buttons */
-  --site-secondary-rgb: 61, 232, 92; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
+  --site-primary: #2F0A0E; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
+  --site-primary-hover: #638328; /* EDIT: primary hover colour; hovered buttons and links */
+  --site-primary-active: #CEDE9B; /* EDIT: pressed/selected primary button colour */
+  --site-primary-rgb: 47, 10, 14; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
+  --site-secondary: #2F0A0E; /* EDIT: secondary brand colour; secondary buttons and utility classes */
+  --site-secondary-hover: #638328; /* EDIT: hover state for secondary buttons and links */
+  --site-secondary-active: #CEDE9B; /* EDIT: pressed/selected secondary buttons */
+  --site-secondary-rgb: 47, 10, 14; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
 
   /* Semantic colors — adjust to match your brand */
   --site-success: #3de85c; /* EDIT: success/confirmation status colour */
@@ -40,18 +40,18 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
 
   /* Backgrounds and text */
   --site-body-bg: #eee6d5; /* EDIT: overall page background */
-  --site-surface:#ffffff; /* EDIT: cards, forms, modals and accordion backgrounds */
-  --site-surface-muted: #ffffff; /* EDIT: shaded sections, card headers, dropdown hover and footer */
-  --site-text: #000000; /* EDIT: default paragraph/body and table text */
+  --site-surface:#cede9b; /* EDIT: cards, forms, modals and accordion backgrounds */
+  --site-surface-muted: #CEDE9B; /* EDIT: shaded sections, card headers, dropdown hover and footer */
+  --site-text: #2F0A0E; /* EDIT: default paragraph/body and table text */
   --site-text-muted: #333333; /* EDIT: subdued labels, footer text and .text-muted */
-  --site-heading: #000000; /* EDIT: all heading text (h1–h6), navbar brand */
-  --site-border: #ffffff; /* EDIT: cards, forms, tables and component borders */
-  --site-link: #000000;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
-  --site-link-hover: #3de85c;; /* EDIT: hyperlinks on mouse hover */
+  --site-heading: #2F0A0E; /* EDIT: all heading text (h1–h6), navbar brand */
+  --site-border: #7b95ce; /* EDIT: cards, forms, tables and component borders */
+  --site-link: #2F0a0E;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
+  --site-link-hover: #7B95Ce;; /* EDIT: hyperlinks on mouse hover */
 
   /* Fonts and sizing */
-  --site-font: "Spectral", system-ui, -apple-system, "Times New Roman", serif; /* EDIT: body text font stack, form and Bootstrap body font */
-  --site-heading-font: var(--site-font); /* EDIT: font for headings h1–h6 */
+  --site-font: "M PLUS Rounded 1c", system-ui, sans-serif; /* EDIT: body text font stack, form and Bootstrap body font */
+  --site-heading-font: "Gamja Flower", system-ui, -apple-system, "Times New Roman", cursive; /* EDIT: font for headings h1–h6 */
   --site-base-size: 1rem; /* EDIT: body text size; rem-based sizes depend on root font size */
   --site-line-height: 1.6; /* EDIT: body paragraph line spacing */
   --site-h1-size: clamp(2rem, 4vw, 3rem); /* EDIT: H1 heading size, responsive via clamp() */
@@ -233,7 +233,7 @@ button:focus-visible,
    ======================================================================== */
 /* Text inputs and select menus: border, corner radius, surface and text; Section A. */
 .form-control, .form-select {
-  border-color: #000000;
+  border-color: #7b95ce;
   border-radius: var(--site-radius);
   background-color: var(--site-surface);
   color: var(--site-text);
@@ -392,7 +392,7 @@ button:focus-visible,
     width: 17rem;
     height: calc(100vh - 2rem);
     align-items: flex-start;
-    padding: 0.5 rem 1rem;
+    padding: 0.5rem 1rem;
     border: none;
     border-radius: 0.5rem;
     box-shadow: var(--site-shadow);
@@ -400,6 +400,8 @@ button:focus-visible,
     width: fit-content;
     margin: 0 auto;
     height: fit-content;
+    background-color: #CEDE98;
+    font-family: "Gamja Flower", system-ui, -apple-system, "Times New Roman", cursive;
   }
 
   #nav .container-fluid {
@@ -415,8 +417,17 @@ button:focus-visible,
     flex-direction: column;
   }
 
+  #nav .navbar .nav-link,
+#nav .navbar .navbar-brand {
+  font-size: 1.4rem;
+}
+
   body {
     padding-left: 19rem;
-    padding-right: 16rem;
+    padding-right: 1rem;
   }
+
+  .accordion-button {
+  font-size: 1.3rem;
+}
 }
